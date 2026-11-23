@@ -1,0 +1,11 @@
+.env
+logs/*
+salidas/*
+fuente/
+!logs/.gitkeep
+!salidas/.gitkeep
+__pycache__/
+*.py[cod]
+.venv/
+desktop.ini
+Thumbs.db
